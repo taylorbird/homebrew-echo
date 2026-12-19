@@ -1,6 +1,6 @@
 cask "echo" do
-  version "1.9.0"
-  sha256 "420bc4664fd2648048ab13a0aff882e11a00e93dd7f48a4bc0ebe9913b012ce3"
+  version "1.9.1"
+  sha256 "7af836ba3f3eaebb44e23e09858227a5632d340b90271134be17359018b9fbae"
 
   url "https://github.com/taylorbird/echo/releases/download/v#{version}/echo-#{version}-arm64.dmg"
   name "echo"
